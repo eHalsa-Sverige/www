@@ -1,6 +1,12 @@
 {
     "data": [
         {
+            "title": "Tätare uppdateringar av begreppssystemet Snomed CT ska ge snabbare nytta för vården",
+            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/tatare-uppdateringar-av-begreppssystemet--snomed-ct-ska-ge-snabbare-nytta-for-varden/",
+            "date": "2026-11-30",
+            "source": "E-hälsomyndigheten"
+        },
+        {
             "title": "Vården behöver stärka arbetet med att upptäcka och förebygga våld bland barn och unga",
             "link": "https://www.socialstyrelsen.se/link/fc8b3725b68e409c8103f41ae9842ebb.aspx",
             "date": "2026-11-27",
@@ -23,15 +29,9 @@
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/den-7-december-ar-sista-dag-att-anvanda-fritidskortet/",
             "date": "2026-11-05",
             "source": "E-hälsomyndigheten"
-        },
-        {
-            "title": "Gemensamma begrepp och strukturer stärker interoperabiliteten ",
-            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/gemensamma-begrepp-och-strukturer-starker-interoperabiliteten/",
-            "date": "2026-11-02",
-            "source": "E-hälsomyndigheten"
         }
     ],
-    "date": "1796004026635",
-    "latestUpdate": "Uppdaterades senast vid: 2026-11-30 03:00",
+    "date": "1796090426257",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-01 03:00",
     "source": "Tillåtelse att ta del och presentera information har införskaffats. Information tillhör respektive källa."
 }
