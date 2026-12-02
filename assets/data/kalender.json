@@ -1,15 +1,6 @@
 {
     "data": [
         [
-            "2026-12-01T13:00:00",
-            "2026-12-01T14:30:00",
-            "Dialogmöte SVOD, om informatik och arbete med sammanhållen planering på 1177",
-            "https://skr.se/evenemang/evenemangskalender/dialogmotesvodominformatikocharbetemedsammanhallenplanering1177.11416.html",
-            "SKR",
-            "1",
-            "FALSE"
-        ],
-        [
             "2026-12-02T12:15:00",
             "2026-12-02T13:00:00",
             "När AI blir verklighet i vården – erfarenheter från Värmland",
@@ -33,6 +24,15 @@
             "Rollen som Myndighet för digital hälsa, MGH",
             "https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/det-europeiska-halsodataomradet-ehds/webbinarier-om-ehds/",
             "E-hälsomyndigheten, Inspektionen för vård och omsorg, Läkemedelsverket, Socialstyrelsen",
+            "1",
+            "FALSE"
+        ],
+        [
+            "2026-12-09T09:00:00",
+            "2026-12-09T10:00:00",
+            "Övergången till ICD-11",
+            "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/evenemang/webbinarium-om-overgangen-till-icd-11",
+            "E-hälsomyndigheten",
             "1",
             "FALSE"
         ],
@@ -145,7 +145,7 @@
             "TRUE"
         ]
     ],
-    "date": "1796090426257",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-01 03:00",
+    "date": "1796176826570",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-02 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
