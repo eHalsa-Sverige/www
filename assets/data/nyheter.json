@@ -1,6 +1,12 @@
 {
     "data": [
         {
+            "title": "Använd Fritidskortet innan den 7 december",
+            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/anvand-fritidskortet-innan-den-7-december/",
+            "date": "2026-12-02",
+            "source": "E-hälsomyndigheten"
+        },
+        {
             "title": "Tätare uppdateringar av begreppssystemet Snomed CT ska ge snabbare nytta för vården",
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/tatare-uppdateringar-av-begreppssystemet--snomed-ct-ska-ge-snabbare-nytta-for-varden/",
             "date": "2026-11-30",
@@ -23,15 +29,9 @@
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/nationell-styrning-kan-forbattra-marknaden-for-vardinformationssystem/",
             "date": "2026-11-09",
             "source": "E-hälsomyndigheten"
-        },
-        {
-            "title": "Den 7 december är sista dag att använda Fritidskortet",
-            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/den-7-december-ar-sista-dag-att-anvanda-fritidskortet/",
-            "date": "2026-11-05",
-            "source": "E-hälsomyndigheten"
         }
     ],
-    "date": "1796176826570",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-02 03:00",
+    "date": "1796263226347",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-03 03:00",
     "source": "Tillåtelse att ta del och presentera information har införskaffats. Information tillhör respektive källa."
 }
