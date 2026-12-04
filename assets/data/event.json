@@ -2,12 +2,6 @@
     "data": [
         [
             "12",
-            "03",
-            "Forskning om och med patientrapporterade utfallsmått ",
-            "https://www.lnu.se/forskning/forskargrupper/ehalsoinstitutet/"
-        ],
-        [
-            "12",
             "08",
             "Rollen som Myndighet för digital hälsa, MGH",
             "https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/det-europeiska-halsodataomradet-ehds/webbinarier-om-ehds/"
@@ -29,9 +23,15 @@
             "17",
             "Health Informatics Conversations med Henrik Ahlenius",
             "https://www.healthdatasweden.eu/eventkalender/hi-conversations-med-henrik-ahlenius"
+        ],
+        [
+            "01",
+            "20",
+            "Från användarinsikt till användbar produkt – lärdomar från utvecklingen av den nya kronologiska journalen",
+            "https://events.teams.microsoft.com/event/d909e431-7dff-458b-bf81-9f44767add31@8c760c90-81eb-45cd-b43c-ec2c4a03080b"
         ]
     ],
-    "date": "1796263226347",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-03 03:00",
+    "date": "1796349626352",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-04 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }

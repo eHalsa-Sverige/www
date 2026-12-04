@@ -1,15 +1,6 @@
 {
     "data": [
         [
-            "2026-12-03T15:00:00",
-            "2026-12-03T16:30:00",
-            "Forskning om och med patientrapporterade utfallsmått ",
-            "https://www.lnu.se/forskning/forskargrupper/ehalsoinstitutet/",
-            "eHälsoinstitutet, Lnu",
-            "1",
-            "FALSE"
-        ],
-        [
             "2026-12-08T12:00:00",
             "2026-12-08T13:00:00",
             "Rollen som Myndighet för digital hälsa, MGH",
@@ -136,7 +127,7 @@
             "TRUE"
         ]
     ],
-    "date": "1796263226347",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-03 03:00",
+    "date": "1796349626352",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-04 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
