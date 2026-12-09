@@ -1,15 +1,6 @@
 {
     "data": [
         [
-            "2026-12-08T12:00:00",
-            "2026-12-08T13:00:00",
-            "Rollen som Myndighet för digital hälsa, MGH",
-            "https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/det-europeiska-halsodataomradet-ehds/webbinarier-om-ehds/",
-            "E-hälsomyndigheten, Inspektionen för vård och omsorg, Läkemedelsverket, Socialstyrelsen",
-            "1",
-            "FALSE"
-        ],
-        [
             "2026-12-09T09:00:00",
             "2026-12-09T10:00:00",
             "Övergången till ICD-11",
@@ -136,7 +127,7 @@
             "FALSE"
         ]
     ],
-    "date": "1796695226388",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-08 03:00",
+    "date": "1796781626422",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-09 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
