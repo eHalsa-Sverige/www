@@ -2,12 +2,6 @@
     "data": [
         [
             "12",
-            "09",
-            "Övergången till ICD-11",
-            "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/evenemang/webbinarium-om-overgangen-till-icd-11"
-        ],
-        [
-            "12",
             "15",
             "EHDS Support to stakeholders",
             "https://events.teams.microsoft.com/event/0ff1f996-7f75-4974-87d3-cf5aeb2b68dc@b853f977-4183-428f-855c-ffe7328b6f13?source=copyLinkOneEventsShareDialog"
@@ -29,9 +23,15 @@
             "20",
             "Från användarinsikt till användbar produkt – lärdomar från utvecklingen av den nya kronologiska journalen",
             "https://events.teams.microsoft.com/event/d909e431-7dff-458b-bf81-9f44767add31@8c760c90-81eb-45cd-b43c-ec2c4a03080b"
+        ],
+        [
+            "01",
+            "27",
+            "e-Hälsa+MVTe",
+            "https://e-halsastockholm.se/"
         ]
     ],
-    "date": "1796781626422",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-09 03:00",
+    "date": "1796868026784",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-10 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }

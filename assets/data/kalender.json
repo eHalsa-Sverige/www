@@ -1,15 +1,6 @@
 {
     "data": [
         [
-            "2026-12-09T09:00:00",
-            "2026-12-09T10:00:00",
-            "Övergången till ICD-11",
-            "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/evenemang/webbinarium-om-overgangen-till-icd-11",
-            "E-hälsomyndigheten",
-            "1",
-            "FALSE"
-        ],
-        [
             "2026-12-16T12:15:00",
             "2026-12-16T13:00:00",
             "EHDS och NDI i praktiken – så driver vi utvecklingen tillsammans",
@@ -127,7 +118,7 @@
             "FALSE"
         ]
     ],
-    "date": "1796781626422",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-09 03:00",
+    "date": "1796868026784",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-10 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
