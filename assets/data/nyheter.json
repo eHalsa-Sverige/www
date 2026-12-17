@@ -1,6 +1,12 @@
 {
     "data": [
         {
+            "title": "Nytt stöd ska hjälpa  vården förebygga suicid",
+            "link": "https://www.socialstyrelsen.se/link/e944acefbe604fdebd3007832c37cf48.aspx",
+            "date": "2026-12-16",
+            "source": "Socialstyrelsen"
+        },
+        {
             "title": "Ny rapport visar att Nationella läkemedelslistan används allt mer i vården",
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/ny-rapport-visar-att-nationella-lakemedelslistan-anvands-allt-mer-i-varden/",
             "date": "2026-12-10",
@@ -23,15 +29,9 @@
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/tatare-uppdateringar-av-begreppssystemet--snomed-ct-ska-ge-snabbare-nytta-for-varden/",
             "date": "2026-11-30",
             "source": "E-hälsomyndigheten"
-        },
-        {
-            "title": "Vården behöver stärka arbetet med att upptäcka och förebygga våld bland barn och unga",
-            "link": "https://www.socialstyrelsen.se/link/fc8b3725b68e409c8103f41ae9842ebb.aspx",
-            "date": "2026-11-27",
-            "source": "Socialstyrelsen"
         }
     ],
-    "date": "1797386426204",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-16 03:00",
+    "date": "1797472826226",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-17 03:00",
     "source": "Tillåtelse att ta del och presentera information har införskaffats. Information tillhör respektive källa."
 }

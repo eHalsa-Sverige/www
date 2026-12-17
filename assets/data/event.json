@@ -2,12 +2,6 @@
     "data": [
         [
             "12",
-            "16",
-            "EHDS och NDI i praktiken – så driver vi utvecklingen tillsammans",
-            "https://events.teams.microsoft.com/event/21c2f110-1819-4f25-a0ed-e6db031d131d@8c760c90-81eb-45cd-b43c-ec2c4a03080b"
-        ],
-        [
-            "12",
             "17",
             "Health Informatics Conversations med Henrik Ahlenius",
             "https://www.healthdatasweden.eu/eventkalender/hi-conversations-med-henrik-ahlenius"
@@ -29,9 +23,15 @@
             "27",
             "Framtidens Hälso & Sjukvård",
             "https://framtidenshalsosjukvard.se/"
+        ],
+        [
+            "02",
+            "03",
+            "Från driftstart till verksamhetsnytta – så lyckas vi med införandet",
+            "https://events.teams.microsoft.com/event/e1a104c9-4a82-4dbe-bc02-463a7f68017d@8c760c90-81eb-45cd-b43c-ec2c4a03080b"
         ]
     ],
-    "date": "1797386426204",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-16 03:00",
+    "date": "1797472826226",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-17 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
