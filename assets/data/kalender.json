@@ -1,15 +1,6 @@
 {
     "data": [
         [
-            "2026-12-17T12:00:00",
-            "2026-12-17T13:00:00",
-            "Health Informatics Conversations med Henrik Ahlenius",
-            "https://www.healthdatasweden.eu/eventkalender/hi-conversations-med-henrik-ahlenius",
-            "HDS",
-            "1",
-            "FALSE"
-        ],
-        [
             "2027-01-20T12:15:00",
             "2027-01-20T13:00:00",
             "Från användarinsikt till användbar produkt – lärdomar från utvecklingen av den nya kronologiska journalen",
@@ -100,7 +91,7 @@
             "TRUE"
         ]
     ],
-    "date": "1797472826226",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-17 03:00",
+    "date": "1797559226531",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-18 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
