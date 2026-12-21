@@ -89,9 +89,18 @@
             "Svenska Mässan",
             "2",
             "TRUE"
+        ],
+        [
+            "2027-02-12T12:00:00",
+            "2027-02-12T13:00:00",
+            "Learning from your own health data: The Quantified Self",
+            "https://ui.ungpd.com/Events/d11de4e2-84b5-4abf-80df-f21a183db104",
+            "HDS, Uppsala universitet",
+            "1",
+            "FALSE"
         ]
     ],
-    "date": "1797732026590",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-20 03:00",
+    "date": "1797818426173",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-21 03:00",
     "source": "Information är manuellt insamlad från respektive eventsidor, inget sker automatiskt. Saknas ett event är det bara att meddela oss så lägger vi till det."
 }
