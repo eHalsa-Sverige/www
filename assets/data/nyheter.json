@@ -1,6 +1,18 @@
 {
     "data": [
         {
+            "title": "E-hälsomyndigheten föreslår gemensam nationell tjänst för listning i primärvården",
+            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/e-halsomyndigheten-foreslar-gemensam-nationell-tjanst-for-listning-i-primarvarden/",
+            "date": "2026-12-21",
+            "source": "E-hälsomyndigheten"
+        },
+        {
+            "title": "Fler barn än någonsin behandlas med obesitasläkemedel",
+            "link": "https://www.socialstyrelsen.se/link/2d41fee2e05247bc829a2ca8dba3f827.aspx",
+            "date": "2026-12-21",
+            "source": "Socialstyrelsen"
+        },
+        {
             "title": "Från planering till test – nästa steg mot nationell digital infrastruktur",
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/fran-planering-till-test--nasta-steg-mot-nationell-digital-infrastruktur-for-halsa-vard-och-omsorg/",
             "date": "2026-12-17",
@@ -17,21 +29,9 @@
             "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/ny-rapport-visar-att-nationella-lakemedelslistan-anvands-allt-mer-i-varden/",
             "date": "2026-12-10",
             "source": "E-hälsomyndigheten"
-        },
-        {
-            "title": "E-hälsomyndigheten föreslår enklare hantering av återbäringar och regionala subventioner",
-            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/e-halsomyndigheten-foreslar-enklare-hantering-av-aterbaringar-och-regionala-subventioner/",
-            "date": "2026-12-03",
-            "source": "E-hälsomyndigheten"
-        },
-        {
-            "title": "Använd Fritidskortet innan den 7 december",
-            "link": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/anvand-fritidskortet-innan-den-7-december/",
-            "date": "2026-12-02",
-            "source": "E-hälsomyndigheten"
         }
     ],
-    "date": "1797818426173",
-    "latestUpdate": "Uppdaterades senast vid: 2026-12-21 03:00",
+    "date": "1797904828220",
+    "latestUpdate": "Uppdaterades senast vid: 2026-12-22 03:00",
     "source": "Tillåtelse att ta del och presentera information har införskaffats. Information tillhör respektive källa."
 }
